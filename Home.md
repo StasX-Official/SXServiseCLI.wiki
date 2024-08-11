@@ -26,6 +26,7 @@ How to contact technical support?
  - You can contact technical support using an email address.
  - Information and questions: sxservise@outlook.com
  - Developer's main email: stasx.official.xx@gmail.com
+ - Telegram - https://t.me/sxservisecli
 
 Information:
  - We do not serve: Russia and Belarus. (Without payment and access to services)
